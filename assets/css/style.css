@@ -8,6 +8,7 @@ body {
     background-repeat: no-repeat;
 }
 
+
 .header {
     color: rgb(66, 103, 123);
     padding: 45px;
@@ -30,11 +31,8 @@ body {
     justify-content: center;
     gap: 40px;
 }
-.sp-only {
-    display: none;
-}
 
-.stamp-card,.wans-note {
+.works {
     padding: 10px;
     color: rgb(66, 103, 123);
     background-color: rgba(255, 255, 255, 0.35);
@@ -44,9 +42,8 @@ body {
     justify-content: center;
 }
 
-.stamp-card:hover,.wans-note:hover {
+.works:hover {
     transform: scale(1.02);
-
 }
 
 ul {
@@ -54,6 +51,10 @@ ul {
     padding-left: 0;
 }
 
+
+.sp-only {
+    display: none;
+}
 .footer {
     padding: 20px;
     color: white;
@@ -62,15 +63,9 @@ ul {
 
 a {
     color: inherit;
-    background: none;
-    border: none;
-    outline: none;
-}
+    word-break: break-all;
 
-a:visited {
-    color: inherit;
 }
-
 @media (max-width: 768px) {
     body {
         font-size: 14px;
@@ -83,12 +78,17 @@ a:visited {
     }
 
     .sp-only {
-        display: inline;
+        display: block;
     }
-
-    .stamp-card,.wans-note {
-        min-width: 340px;
-
+    p {
+    max-width: 60ch;
+    margin: 0 auto; 
+    }
+    .sp-only {
+        display: block;
+    }
+    .works {
+       min-width: 330px;
     }
 
 
